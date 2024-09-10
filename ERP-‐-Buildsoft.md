@@ -1,4 +1,4 @@
-## Registro de horas
+## Módulo de Registro de horas
 ### Integrantes
 
 |Nombre         | Correo                  |
