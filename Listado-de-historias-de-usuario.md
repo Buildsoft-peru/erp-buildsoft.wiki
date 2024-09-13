@@ -1,9 +1,9 @@
-| Identificador  | Nombre               | Descripción     | Responsable      | 
-|----------------|----------------------|-----------------|------------------|
-| [HU001](HU001) | Nombre de la HU      | Como ........, quiero ....., para..... |  | 
-| [HU002](HU002) | Nombre de la HU      | Como ........, quiero ....., para..... |  | 
-| [HU003](HU003) | Nombre de la HU      | Como ........, quiero ....., para..... |  | 
-| [HU004](HU004) | Nombre de la HU      | Como ........, quiero ....., para..... |  | 
+| Sprint  | Identificador  | Nombre               | Descripción     | Responsable      | 
+|---------|----------------|----------------------|-----------------|------------------|
+|Sprint1  | [HU001](HU001) | Nombre de la HU      | Como ........, quiero ....., para..... |  | 
+|Sprint1  |[HU002](HU002) | Nombre de la HU      | Como ........, quiero ....., para..... |  | 
+|Sprint2  | [HU003](HU003) | Nombre de la HU      | Como ........, quiero ....., para..... |  | 
+|Sprint2  | [HU004](HU004) | Nombre de la HU      | Como ........, quiero ....., para..... |  | 
 
 ### Revisión
 | Criterio      | Comentario       | Realizado por |
