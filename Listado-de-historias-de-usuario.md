@@ -7,8 +7,8 @@
 |Sprint2  | [HU005](HU005) | Modificar concepto costo| Como administrador, quiero poder modificar un concepto de costo existente para actualizar su información y mantener los datos correctos y actualizados.|  | 
 |Sprint2  | [HU006](HU006) |Eliminar concepto costo| Como administrador, quiero poder eliminar conceptos de costo del sistema para asegurar que los conceptos obsoletos o incorrectos ya no estén disponibles.|  | 
 |Sprint2  | [HU007](HU007) |Listar concepto costo  | Como administrador, quiero poder ver una lista de todos los conceptos de costo registrados en el sistema para revisar, modificar o eliminar según sea necesario. |  | 
-|Sprint2  | [HU009](HU009) |Listar costo personal    | Como administrador, quiero poder ver un listado de todos los empleados junto con sus datos de costos de personal para un periodo específico |  | 
-|Sprint2  | [HU008](HU008) | Registrar costo personal    | Como administrador, quiero poder guardar los costos de personal ingresados para cada empleado en un periodo de planilla específico |  | 
+|Sprint2  | [HU008](HU008) |Listar costo personal    | Como administrador, quiero poder ver un listado de todos los empleados junto con sus datos de costos de personal para un periodo específico |  | 
+|Sprint2  | [HU009](HU009) | Registrar costo personal    | Como administrador, quiero poder guardar los costos de personal ingresados para cada empleado en un periodo de planilla específico |  | 
 
 
 ### Revisión
