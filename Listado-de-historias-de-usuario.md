@@ -1,9 +1,10 @@
 | Sprint  | Identificador  | Nombre               | Descripción     | Responsable      | 
 |---------|----------------|----------------------|-----------------|------------------|
-|Sprint1  | [HU001](HU001) | Nombre de la HU      | Como ........, quiero ....., para..... |  | 
-|Sprint1  |[HU002](HU002) | Nombre de la HU      | Como ........, quiero ....., para..... |  | 
-|Sprint2  | [HU003](HU003) | Nombre de la HU      | Como ........, quiero ....., para..... |  | 
-|Sprint2  | [HU004](HU004) | Nombre de la HU      | Como ........, quiero ....., para..... |  | 
+|Sprint1  | [HU001](HU001) | Registrar horas    | Como empleado, quiero una pantalla en la cual pueda registrar mis horas  |  | 
+|Sprint1  |[HU002](HU002) | Registro de vacaciones    | Como administrador, quiero poder agregar una nueva solicitud de vacaciones en una plataforma digital para registrar los días solicitados por los empleados y su estado. |  | 
+|Sprint2  | [HU003](HU003) | Listar solicitudes de vacaciones    | Como administrador, quiero poder ver una lista de todas las solicitudes de vacaciones realizadas por los empleados para poder revisarlas, actualizarlas o eliminarlas según sea necesario. |  | 
+|Sprint2  | [HU004](HU004) | Registrar costo personal    | Como administrador, quiero poder guardar los costos de personal ingresados para cada empleado en un periodo de planilla específico |  | 
+|Sprint2  | [HU005](HU005) |Listar costo personal    | Como administrador, quiero poder ver un listado de todos los empleados junto con sus datos de costos de personal para un periodo específico |  | 
 
 ### Revisión
 | Criterio      | Comentario       | Realizado por |
