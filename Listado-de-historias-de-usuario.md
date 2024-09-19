@@ -9,8 +9,7 @@
 |Sprint2  | [HU007](HU007) |Listar concepto costo  | Como administrador, quiero poder ver una lista de todos los conceptos de costo registrados en el sistema para revisar, modificar o eliminar según sea necesario. |  | 
 |Sprint2  | [HU008](HU008) |Registrar costo personal    | Como administrador, quiero poder ver un listado de todos los empleados junto con sus datos de costos de personal para un periodo específico |  | 
 |Sprint2  | [HU009](HU009) | Listar costo personal    | Como administrador, quiero poder guardar los costos de personal ingresados para cada empleado en un periodo de planilla específico |  | 
-|Sprint2  | [HU010](HU010) | Listar costo personal    | Como administrador, quiero poder guardar los costos de personal ingresados para cada empleado en un periodo de planilla específico |  | 
-|Sprint2  | [HU011](HU011) | Exportar reporte de horas trabajadas  | Como administrador, quiero poder exportar un reporte de horas trabajadas en formato Excel, que incluya todos los datos de la lista filtrada y un cálculo automático del costo total asociado, para poder analizar los datos fuera del sistema.|  | 
+|Sprint2  | [HU010](HU010) | Exportar reporte de horas trabajadas  | Como administrador, quiero poder exportar un reporte de horas trabajadas en formato Excel, que incluya todos los datos de la lista filtrada y un cálculo automático del costo total asociado, para poder analizar los datos fuera del sistema.|  | 
 
 
 ### Revisión
