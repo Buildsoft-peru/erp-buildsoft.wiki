@@ -3,8 +3,10 @@
 ## Módulo de registro de horas
 ### Integrantes
 
-|Nombre         | Correo                  |
-|---------------| ------------------------|
-|Natán Dávila   |ndavilal@buildsoft.com.pe |
-|Fabián Córdova |fabian.cordova@buildsoft.com.pe |
+|Nombre         | Correo                  |Usuario Git|
+|---------------| ------------------------|-----------|
+|Wilder López   |wlopezm@buildsoft.com.pe|buildsoft-wlopezm|
+|Natán Dávila   |ndavilal@buildsoft.com.pe ||
+|Fabián Córdova |fabian.cordova@buildsoft.com.pe ||
+|Kevin Pinaud |kevin.pinaud@buildsoft.com.pe||
 
