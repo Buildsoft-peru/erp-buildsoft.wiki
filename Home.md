@@ -9,4 +9,5 @@
 |Natán Dávila   |ndavilal@buildsoft.com.pe ||
 |Fabián Córdova |fabian.cordova@buildsoft.com.pe ||
 |Kevin Pinaud |kevin.pinaud@buildsoft.com.pe||
+|Fernando Lopez |fernando.lope@buildsoft.com.pe||
 
