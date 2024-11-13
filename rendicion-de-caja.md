@@ -1,5 +1,5 @@
 | Sprint  | Identificador  | Nombre               | Descripción     | Responsable      | Revisor|
-|---------|----------------|----------------------|-----------------|------------------||
+|---------|----------------|----------------------|-----------------|------------------|--------|
 |Sprint1   | [HU001](HU001) | Listar concepto costo    | Como administrador, quiero poder ver una lista de todos los conceptos de costo registrados en el sistema para revisar, modificar o eliminar según sea necesario. |  | |
 |Sprint1  |[HU002](HU002) | Guardar concepto costo   | Como administrador, quiero poder guardar nuevos conceptos de costo en el sistema para asegurar que |
 
